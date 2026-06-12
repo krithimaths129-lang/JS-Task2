@@ -1,0 +1,23 @@
+<h1 id="head">Name</h1>
+<button onclick="update1()" id="name1">Pavi</button>
+<button onclick="update2()" id="name2">Vasu</button>
+<button onclick="update3()" id="name3">Krisi</button>
+<script>
+    var head = document.getElementById("head")
+    var name1 =document.getElementById("name1")
+    var name2 =document.getElementById("name2")
+    var name3 =document.getElementById("name3")
+    function update1()
+    {
+        head.textContent = name1.textContent
+    }
+    function update2()
+    {
+        head.textContent = name2.textContent
+    }
+    function update3()
+    {
+        head.textContent = name3.textContent
+    }
+    
+</script>
